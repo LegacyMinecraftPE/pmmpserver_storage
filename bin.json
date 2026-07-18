@@ -1,0 +1,17 @@
+[
+  {
+    "os": "linux",
+    "name": "PHP 8.0 Linux x86_64",
+    "url": "https://github.com/kotyaralih/NostalgiaCore/releases/download/NostalgiaCore_1.1.1_02/PHP-Linux-x86_64.tar.gz"
+  },
+  {
+    "os": "linux",
+    "name": "PHP 8.0 Linux ARMv8",
+    "url": "https://github.com/kotyaralih/NostalgiaCore/releases/download/NostalgiaCore_1.1.1_02/PHP_Linux_ARMv8.tar.gz"
+  },
+  {
+    "os": "windows",
+    "name": "PHP 8.0 Windows x64",
+    "url": "https://github.com/kotyaralih/NostalgiaCore/releases/download/NostalgiaCore_1.1.1_02/PHP_Windows_x64.zip"
+  }
+]
