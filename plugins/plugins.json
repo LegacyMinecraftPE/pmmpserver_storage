@@ -1,0 +1,24 @@
+[
+  {
+    "name": "PerWorldGamemode",
+    "description": "Control gamemode on different worlds",
+    "version": "0.8.1, 0.8.0",
+    "versions": [
+      {
+        "name": "1.2.6",
+        "url": "https://raw.githubusercontent.com/MCPE-Source/plugins/main/data/0.8.1/PerWorldGamemode/PerWorldGamemode.php"
+      }
+    ]
+  },
+  {
+    "name": "Spawn+",
+    "description": "Set custom spawn in world",
+    "version": "0.8.1, 0.8.0",
+    "versions": [
+      {
+        "name": "1.2",
+        "url": "https://raw.githubusercontent.com/MCPE-Source/plugins/main/data/0.8.0,_0.8.1/Spawn+/Spawn+.php"
+      }
+    ]
+  }
+]
